@@ -1,0 +1,8 @@
+Lemma. A simple graph on 99 vertices with 689 edges and with at most two common neighbors for every distinct pair, at most one for every edge, has maximum degree at most 14.
+Write A for adjacency, e=degree−14, c=A², and t_i=196−sum_{j in N(i)}d_j >=0 by the pair caps. Put T=sum t_i. For a deficit h=693−m, sum e=−2h and T+sum e²=56h. Expanding A t gives (At)_i=196e_i+14t_i−(ce)_i. Direct combination gives the exact nonnegative remainder
+54h−183e_i = [T−(At)_i]+14t_i+sum_{j!=i} e_j(e_j+1−c_ij).
+The integrality of e_j and 0≤c_ij≤2 imply nonnegativity term by term. In particular at h=4 every positive e_i equals 1 and every degree is at most 15.
+Assume P>0 vertices have e=1. On the low vertices put q_j=−e_j>0, with Q=sum q=P+8, W=sum q². For each high i, t_i=−14−sum_{j in N(i)}e_j>=0 forces sum_{low neighbors}q_j>=14. Thus P>=6. For each low j let r_j count its high neighbors. Cauchy and the at-most-two-common-neighbors cap give
+  (14P)² ≤ (sum q_j r_j)² ≤ W sum r_j² ≤ W[15P+2P(P−1)].
+The last bound counts pairs of distinct high vertices and uses sum r_j ≤15P. At high i the preceding exact identity gives [T−(At)_i]+W−Q ≤33, since the individual low terms are at least q_j(q_j−1). Consequently W≤P+41 and 196P≤(P+41)(2P+13), which rules out every 6≤P≤44. Also Q²≤(99−P)W implies (P+8)²≤(99−P)(P+41), forcing P≤56.
+Finally sum T−(At)_i over all high i. Every vertex has at most 15 high neighbors and t is nonnegative, so (P−15)T ≤ P(P+41−W). Substituting T=224−P−W yields 198P−2P²−3360+15W≤0. But 45≤P≤56 yields 198P−2P²≥45*(198−112)=3870>3360. Contradiction.
