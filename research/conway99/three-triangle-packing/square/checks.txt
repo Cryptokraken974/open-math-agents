@@ -1,0 +1,7 @@
+Verified 17792 first rows, fully saturated four-corner neighborhoods, graphs and negative integer certificates.
+prime 1009 local tuples 1240 with exact modular norm 0 det 827568144807446412418087762243895326828848259716366336
+prime 10007 local tuples 1240 with exact modular norm 0 det 827568144807446412418087762243895326828848259716366336
+prime 100003 local tuples 1240 with exact modular norm 0 det 827568144807446412418087762243895326828848259716366336
+prime 1000000007 local tuples 1240 with exact modular norm 0 det 827568144807446412418087762243895326828848259716366336
+pairs 680625 cap-valid 32746 singular-mod-prime 0 modular-norm exclusions 32737 other 9
+Both 44-point Gram matrices positive definite. Minus-four determinant 45912849290312900466124105871801657785648401485021184 between consecutive squares at 214272838433416241675658552

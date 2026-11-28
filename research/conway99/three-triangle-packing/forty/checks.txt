@@ -1,0 +1,7 @@
+Retained points 144 edges 900 omitted cell edges 4
+Cell incidence histogram {0: 72, 1: 72}
+Centered residual rank 53 bound 54
+Profile domain histogram {312: 72, 2520: 72}
+Recovered every interface entry from the supplied independent rows.
+Signed hidden-row domain histogram {1: 36}
+Reconstructed order 243 all 29403 pairs passed.

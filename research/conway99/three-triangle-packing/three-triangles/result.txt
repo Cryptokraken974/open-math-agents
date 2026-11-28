@@ -1,0 +1,1 @@
+Exterior edges 454 score 11748 of 14832; degree squared error 720 ordered-pair deficit 5448 unsaturated unordered pairs 2197

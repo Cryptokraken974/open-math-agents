@@ -1,0 +1,20 @@
+Aggregate spectral constraints exclude every weight 53 through 58.
+Weight 59: 3 count assignments excluded by integer Farkas vectors.
+Weight 60: 13 count assignments excluded by integer Farkas vectors.
+Weight 61: 32 count assignments excluded by integer Farkas vectors.
+Rooted weight 62: 16 certified exclusions; 0 permitted aggregate assignments.
+Rooted weight 64: 36 certified exclusions; 7 permitted aggregate assignments.
+Verified all 22 permitted frequency signatures for the projective search.
+6 heavy points, 3 heavy-point orbits, 78 framed sets
+  layouts 81 orthogonal signings up to sign 1301 signatures accepted 0 min failed words 6
+8 heavy points, 2 heavy-point orbits, 690 framed sets
+  layouts 0 orthogonal signings up to sign 0 signatures accepted 0 min failed words 32
+10 heavy points, 1 heavy-point orbits, 28 framed sets
+  layouts 1 orthogonal signings up to sign 8 signatures accepted 0 min failed words 10
+6 heavy points, 78 framed heavy subsets, 0 orbit reductions used
+  layouts 288 orthogonal signings up to sign 4848 signatures accepted 0 min failed words 6
+8 heavy points, 690 framed heavy subsets, 0 orbit reductions used
+  layouts 0 orthogonal signings up to sign 0 signatures accepted 0 min failed words 32
+10 heavy points, 28 framed heavy subsets, 0 orbit reductions used
+  layouts 28 orthogonal signings up to sign 224 signatures accepted 0 min failed words 10
+All arithmetic and finite projective certificates passed.

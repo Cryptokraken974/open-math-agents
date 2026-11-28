@@ -1,0 +1,3 @@
+'ConwaySquare.no_seventeen' depends on axioms: [propext, Quot.sound]
+'ConwaySquare.max_four_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConwaySquare.no_five_five_five' depends on axioms: [propext, Quot.sound]

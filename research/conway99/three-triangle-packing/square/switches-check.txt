@@ -1,0 +1,1 @@
+{'simple switches': 480, 'pair caps': 155, 'both positive definite': 25, 'nonsquare': 25}

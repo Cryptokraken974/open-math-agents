@@ -1,0 +1,6 @@
+The candidate was found with the following commands using a C++17 compiler and the libc++ shuffle implementation. Another implementation of the standard-library shuffle can choose a different search trajectory. Independent validation of the distributed candidate requires only the final Python command.
+python3 control.py /tmp/conway-90-seed.txt
+c++ -O3 -std=c++17 search.cpp -o /tmp/conway-90-search
+/tmp/conway-90-search /tmp/conway-90-seed.txt /tmp/conway-90-middle.txt 4500 5667
+/tmp/conway-90-search /tmp/conway-90-middle.txt /tmp/conway-90-final.txt 16000 5083
+python3 verify.py candidate.txt

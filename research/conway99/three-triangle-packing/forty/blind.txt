@@ -1,0 +1,13 @@
+Retained points 144 edges 900 omitted cell edges 4
+Cell incidence histogram {0: 72, 1: 72}
+Centered residual rank 53 bound 54
+Profile domain histogram {312: 72, 2520: 72}
+Recovered every interface entry from the supplied independent rows.
+Signed hidden-row domain histogram {1: 36}
+Reconstructed order 243 all 29403 pairs passed.
+Unsigned four-column options Counter({1: 18})
+Unsigned binary choices 0 linear rank 0 free 0
+Unordered complete group systems 1
+Four-color assignment linear nullity 2
+Solutions for six candidate deleted-axis endpoints [1, 1, 0, 0, 1, 1]
+UNSEEDED success: independent input consisted only of the 144 labeled pairs and their 900 internal edges. All 29,403 pairs verified.

@@ -1,0 +1,7 @@
+Positive definite basis determinant 2937790258954576387717732159045125840544693376048481435648
+size 7 before norm 2116584 after mod 1009: 2130
+size 8 before norm 3333368 after mod 1009: 3349
+size 7 before norm 2116584 after mod 1013: 2003
+size 8 before norm 3333368 after mod 1013: 3364
+survive both modular norms 4
+exact far profiles 0

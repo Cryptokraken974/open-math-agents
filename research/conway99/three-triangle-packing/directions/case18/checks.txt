@@ -1,0 +1,14 @@
+Description 0 footprints 277 independent exact recursion nodes 4
+Description 1 footprints 277 independent exact recursion nodes 6
+Description 2 footprints 244 independent exact recursion nodes 1
+Description 3 footprints 244 independent exact recursion nodes 1
+Description 4 footprints 244 independent exact recursion nodes 1
+Description 5 footprints 244 independent exact recursion nodes 1
+Description 6 footprints 244 independent exact recursion nodes 1
+Description 7 footprints 244 independent exact recursion nodes 1
+Description 8 footprints 244 independent exact recursion nodes 1
+Description 9 footprints 244 independent exact recursion nodes 1
+Description 10 footprints 244 independent exact recursion nodes 1
+Description 11 footprints 244 independent exact recursion nodes 1
+Description 12 footprints 244 independent exact recursion nodes 1
+Description 13 footprints 244 independent exact recursion nodes 1

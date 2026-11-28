@@ -1,0 +1,21 @@
+star with 1 matched leaf pairs: determinant 40122452017152
+star with 2 matched leaf pairs: determinant 30463343198208
+star with 3 matched leaf pairs: determinant 22455364091904
+star with 4 matched leaf pairs: determinant 15850845241344
+Rebuilt all 29,403 pairs including all 8,778 pairs among the 133 withheld-profile vertices; decoded all three center colors.
+All 300 anticomplete partners of one control triangle, double-near edge distribution {0: 240, 18: 60}
+14 616 vs 620 classes 24
+Counter({'sat': 24})
+15 624 vs 618 classes 0
+16 632 vs 616 classes 0
+17 640 vs 614 classes 0
+18 648 vs 612 classes 0
+19 668 vs 610 classes 0
+20 688 vs 608 classes 0
+21 708 vs 606 classes 0
+22 728 vs 604 classes 0
+23 748 vs 602 classes 0
+24 768 vs 600 classes 0
+25 792 vs 598 classes 0
+26 816 vs 596 classes 0
+27 840 vs 594 classes 0

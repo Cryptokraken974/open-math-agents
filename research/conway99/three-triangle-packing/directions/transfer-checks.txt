@@ -1,0 +1,8 @@
+((4, 4, 7), (18, 18, 63), ((0, 2, 0), (2, 0, 0), (21, 21, 0)))
+((4, 4, 7), (32, 32, 35), ((0, 2, 14), (2, 0, 14), (0, 0, 0)))
+((5, 5, 5), (33, 33, 33), ((0, 4, 4), (4, 0, 4), (4, 4, 0)))
+The equal-valency row violates 7 | number of rainbow triangles.
+Possible binary class sizes 238 455
+Possible binary class sizes 231 462
+Possible binary class sizes 329 364
+Possible binary class sizes 315 378

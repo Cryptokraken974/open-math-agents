@@ -1,0 +1,15 @@
+cyclic.txt 2 -1
+cyclic.txt 3 1
+cyclic.txt 5 1
+cyclic.txt 7 -1
+cyclic.txt 11 1
+candidate_204_86.txt 2 -1
+candidate_204_86.txt 3 -1
+candidate_204_86.txt 5 1
+candidate_204_86.txt 7 1
+candidate_204_86.txt 11 1
+candidate_584_222.txt 2 -1
+candidate_584_222.txt 3 -1
+candidate_584_222.txt 5 1
+candidate_584_222.txt 7 1
+candidate_584_222.txt 11 1

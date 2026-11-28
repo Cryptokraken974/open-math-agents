@@ -1,0 +1,1 @@
+Burnside check 22 conjugacy classes; 10323979 raw templates; 9300 orbits.

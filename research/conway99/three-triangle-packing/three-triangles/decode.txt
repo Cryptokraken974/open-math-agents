@@ -1,0 +1,2 @@
+Unlabeled 234-vertex exterior reconstructed a 243-vertex graph; all 29403 pairs pass.
+Recovered hidden coordinates in zero-, one-, and three-triple synthetic incidence systems.

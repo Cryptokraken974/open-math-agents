@@ -1,0 +1,18 @@
+candidate_204_86.txt local 64931 norm survivors 141
+max degree 110 initial possible >=50 1
+clique-51 core 141 to 1
+clique-51 core 1 to 0
+clique-51 core 0 to 0
+remaining label counts 0 Counter()
+remaining label counts 1 Counter()
+remaining label counts 2 Counter()
+remaining label counts 3 Counter()
+candidate_584_222.txt local 66146 norm survivors 191
+max degree 165 initial possible >=50 1
+clique-51 core 191 to 1
+clique-51 core 1 to 0
+clique-51 core 0 to 0
+remaining label counts 0 Counter()
+remaining label counts 1 Counter()
+remaining label counts 2 Counter()
+remaining label counts 3 Counter()

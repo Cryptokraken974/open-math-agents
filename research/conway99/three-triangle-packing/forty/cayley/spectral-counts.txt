@@ -1,0 +1,15 @@
+group 1 modular orbits 2 both spectral tests 0 labeled 0
+group 2 modular orbits 5 both spectral tests 0 labeled 0
+group 3 modular orbits 1 both spectral tests 0 labeled 0
+group 4 modular orbits 0 both spectral tests 0 labeled 0
+group 5 modular orbits 26 both spectral tests 0 labeled 0
+group 6 modular orbits 74 both spectral tests 0 labeled 0
+group 7 modular orbits 2 both spectral tests 0 labeled 0
+group 8 modular orbits 33 both spectral tests 0 labeled 0
+group 9 modular orbits 10 both spectral tests 0 labeled 0
+group 10 modular orbits 14 both spectral tests 0 labeled 0
+group 11 modular orbits 2 both spectral tests 0 labeled 0
+group 12 modular orbits 28 both spectral tests 12 labeled 440
+group 13 modular orbits 64 both spectral tests 0 labeled 0
+group 14 modular orbits 3 both spectral tests 0 labeled 0
+Total surviving group-automorphism orbits 12
