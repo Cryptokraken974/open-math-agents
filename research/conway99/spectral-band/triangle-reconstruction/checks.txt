@@ -1,0 +1,16 @@
+triangle_scaffold.py
+9 points: restored the entire exterior from 0 triangles, 9 rootings.
+243 points: restored the entire exterior from 660 triangles, 4 rootings.
+35560 candidate triples; GF(2) ranks for degrees, parities, stacked: 84, 273, 357.
+erasure_two.py
+Two erasures: 13778 normalized original pairs; no alternate pair has the same syndrome.
+erasure_delta.py
+Nine points support the forced change; every changed row has two gains and two losses.
+Nine points support the forced change; every changed row has two gains and two losses.
+switch_controls.py
+9-point control: all 5,040 distinct labeled copies passed the signed-neighborhood bounds.
+9-point control: 8 swaps and all four internal edge counts for 3-cycles checked.
+243-point control: 242 swaps and all four internal edge counts for 3-cycles checked.
+erasure_three.cpp (C++17)
+pair orbits=24 configs=1074710 candidate reassignments=17810382 equal syndromes=7
+All finite checks passed.
