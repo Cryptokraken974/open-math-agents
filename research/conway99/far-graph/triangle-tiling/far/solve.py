@@ -80,8 +80,13 @@ def initial(k,D):
          all(0<=j<n and i in D[j] for j in row) for i,row in enumerate(D)),
          'far graph must be simple symmetric and regular')
     E=[[int(p in x) for p in range(d)] for x in labels]
-    C=[[2-int(p in x or (p^1) in x)-sum(E[y][p] for y in D[i]) for p in range(d)]
-       for i,x in enumerate(labels)]
+    DE=[[sum(E[y][p] for y in D[i]) for p in range(d)] for i in range(n)]
+    totals=mm(trans(E),DE)
+    for p in range(d):
+        coarse=[v+(k-8)*int(q in (p,p^1))-(2*k-14) for q,v in enumerate(totals[p])]
+        need(all(v>=0 for v in coarse) and sum(coarse)==4 and coarse[p] in (0,2),
+             'wrong aggregate counts between far label stars')
+    C=[[2-int(p in x or (p^1) in x)-DE[i][p] for p in range(d)] for i,x in enumerate(labels)]
     choices=[options(c) for c in C]
     G=[[2*((k-2)*(i==j)+2-len(D[i]&D[j])-int(j in D[i])-dot(E[i],E[j]))-dot(C[i],C[j])
         for j in range(n)] for i in range(n)]

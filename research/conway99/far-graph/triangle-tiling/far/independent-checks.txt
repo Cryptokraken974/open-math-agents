@@ -1,4 +1,5 @@
 Independent saturated-overlap decoder: k=22, 180 labeled far points, 20 saturated graphs, minimum degree 27, maximum missing degree 8.
 Restored both original 180-by-20 incidence arrays up to one global interchange.
 Elementary integer near completion restored every edge and verified all 29,403 pairs.
+The ordered label-star edge counts satisfy the 4-regular matching and crossing identity.
 The independent decoder rejects the degree-preserving two-edge switch (invalid incidence residual).

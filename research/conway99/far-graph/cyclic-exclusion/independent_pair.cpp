@@ -67,7 +67,19 @@ struct Model{
   return e==int((b.neighbors>>x)&1)&&a.a!=b.a&&a.b!=b.b&&e+pc(em[x]&em[y])+pc(a.neighbors&b.neighbors)+pc(a.a&b.a)+pc(a.b&b.b)==2;
  }
 };
+int replay_single(const char* verdict){
+ ifstream w(verdict);string a,b;int n=0,s=0;long long checked=0;
+ while(getline(cin,a)){
+  istringstream l(a);string mark;int i;l>>mark;if(mark!="candidate")continue;l>>i;
+  assert(getline(w,b));istringstream r(b);if(b.rfind("survivor ",0)==0){assert(b=="survivor "+a);s++;continue;}
+  int j,t,d;r>>j>>t>>d;assert(i==j);Model m(l);
+  int mask=(1<<t)|(1<<((t+d)%12));assert(m.rows(mask).empty());n++;
+  if(n%2000==0)cout<<"verified "<<n<<endl;
+ }
+ assert(!getline(w,b));cout<<"verified "<<n<<" single certificates and "<<s<<" marked survivors"<<endl;return 0;
+}
 int main(int argc,char**argv){
+ if(argc==3&&string(argv[1])=="single")return replay_single(argv[2]);
  if(argc!=3)return 2;ifstream prof(argv[1]),w(argv[2]);string a,b;int n=0;long long counts=0;
  while(getline(prof,a)){
   assert(getline(w,b));istringstream l(a),r(b);string mark;int i,j,x,y,na,nb;

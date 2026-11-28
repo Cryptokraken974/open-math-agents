@@ -24,4 +24,8 @@ For those 320, joint.cpp lists the choices at each further vertex. A pair of cho
     c++ -std=c++17 -O3 independent_pair.cpp -o /tmp/conway-pair-audit
     /tmp/conway-pair-audit survivors.txt joint-rejections.log
 
-The single-target output records each rejected template or a full survivor record prefixed by “survivor”. The 320 corresponding complete generator records are in survivors.txt; they can be selected by ID from the generator output. The second run prints the two obstructed endpoint-pair masks for each of the 320. The stored logs give the counts and per-template obstructions. A separate verifier enumerates the far edges before splitting signs. It reproduced the two domain sizes for each of the 320 last cases and checked all 3,522 pairs of options. See independent_pair.cpp and independent_pair.txt. These are exact finite computations with source and replay. They concern this single local pattern.
+An independent check of the 23,348 empty single-vertex domains can also be run with:
+
+    /tmp/conway-pair-audit single rejections.log < /tmp/conway-prefixes.txt
+
+The single-target output records each rejected template or a full survivor record prefixed by “survivor”. The 320 corresponding complete generator records are in survivors.txt; they can be selected by ID from the generator output. The second run prints the two obstructed endpoint-pair masks for each of the 320. The stored logs give the counts and per-template obstructions. A separate verifier enumerates the far edges before splitting signs. It also verified all 23,348 individual rejections and reproduced the two domain sizes for each of the 320 last cases and checked all 3,522 pairs of options. See independent_pair.cpp and independent_pair.txt. These are exact finite computations with source and replay. They concern this single local pattern.

@@ -23,6 +23,18 @@ Set W=A−B. A column entry C=0 or 2 forces the signed entry to be zero; C=1 all
 
 Every entry of G is computed from D. No split choices entered this formula.
 
+## Restrictions on the 60-vertex graph before reconstruction
+
+For each far vertex x, its eight neighbors, viewed as edges of the twelve-label graph, have degree at most one on x’s two labels and their mates and at most two elsewhere. Those eight edges therefore form exactly four path components (isolated labels count as paths) and possibly additional cycles. This follows from C≥0 and the identity n−e=12−8=4 for a disjoint union of paths and cycles.
+
+The ten far points containing a fixed label p induce either five independent edges or four independent edges plus two isolates. Indeed a point x containing p has degree 1−C_xp inside that star. The edge p–u_p has exactly one common neighbor, either v_p if u_p and v_p are adjacent or a single far point containing p. The same holds with the two colors exchanged. In the latter case their far neighbors containing p are distinct since C_xp≤1 there.
+
+There is also a linear filter on the full set of far edges. Let M be the twelve-label mate permutation, M_u,M_v the matchings in the other near fibers, and F their crossing permutation. Then
+
+    P=Eᵀ D E + 6(I+M) − 14J = M_u + M_v + F + Fᵀ.
+
+In particular P is entrywise nonnegative with row sums four and diagonal in {0,2}. These inequalities depend linearly on D, applying before any Gram calculation. For example for distinct nonmate p,q the count EᵀDE_pq is at least fourteen. For the proof sum the elementary mixed-pair formulas for both colors from the final reconstruction below and use EᵀE=9I+J−M. In valency k the coefficients 6 and 14 become k−8 and 2k−14.
+
 ## Rank exactly eleven, with sharp-form spectral constraints
 
 The rank is at most eleven from W 1=0. A necessary stronger test is that G has exactly eleven nonzero eigenvalues and every such eigenvalue is in [12,49/2]. To see this, put T=[E A B]ᵀ (36-by-60), denote the cubic near adjacency by N, and let Z be its 3-by-36 color incidence. The near-pair equation gives TTᵀ=12I+2J−N²−N−ZᵀZ. For any centered real column h on the twelve labels, extend it to the vector z=(0,h,−h) on the three near fibers. Then Tᵀz=Wh. The N_r component of Nz is zero because each p has precisely the other-fiber neighbors u_p and v_p. On the remaining 24 coordinates, multiplication for this vector uses the induced 2-regular graph P: one neighbor within its own fiber and one across the pair of fibers. Consequently

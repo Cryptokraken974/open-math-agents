@@ -154,13 +154,23 @@ def integer_completion(far_graph, valency, plus, minus):
     for p in range(d):
         join(near(0,p),near(1,p))
         join(near(0,p),near(2,p))
+    cross = {}
     for p in range(d):
         for q in range(d):
             a = 2-int(p==q)-int(mates[0][p]==q)-int(mates[1][q]==p)
             a -= len(by_label[0][p] & by_label[1][q])
             require(a in (0,1), 'invalid crossing-matching value')
             if a:
+                require(q not in cross, 'crossing repeats a source')
+                cross[q] = p
                 join(near(1,q),near(2,p))
+    require(len(cross)==d and len(set(cross.values()))==d,'crossing fails to be a permutation')
+    for p in range(d):
+        for q in range(d):
+            edge_count = sum(len(far_graph[x] & by_label[0][q]) for x in by_label[0][p])
+            aggregate = edge_count + (valency-8)*int(q in (p,mates[0][p])) - (2*valency-14)
+            factors = int(mates[1][p]==q)+int(mates[2][p]==q)+int(cross[q]==p)+int(cross[p]==q)
+            require(aggregate == factors, 'aggregate 4-regular factor identity failed')
     for i, adjacent in enumerate(far_graph):
         for j in adjacent:
             if i<j:
@@ -201,6 +211,7 @@ def control():
     require(all({original_order[j] for j in adj}==graph[original_order[i]]
                 for i,adj in enumerate(full)), 'wrong labeled graph')
     print('Elementary integer near completion restored every edge and verified all 29,403 pairs.')
+    print('The ordered label-star edge counts satisfy the 4-regular matching and crossing identity.')
     changed = [x.copy() for x in nb]
     switched = False
     for i,j in combinations(range(len(changed)),2):
