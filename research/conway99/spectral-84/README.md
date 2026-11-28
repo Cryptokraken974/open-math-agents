@@ -25,10 +25,11 @@ Reproduce the finite checks:
     python3 check_packings.py 84 examples/outer-420.json
     python3 examples/check_420_stars.py examples/outer-420.json
     python3 examples/check_420_two_stars.py examples/outer-420.json
+    python3 examples/check_420_distance.py examples/outer-420.json
     python3 rooted_control.py
     python3 spectral_reconstruction.py
 
-The 420-edge example obeys the outer inequalities. Adjoining the prescribed 15 vertices and 189 edges gives examples/rooted-609.json, which satisfies every one of the 4,851 original pair bounds. Both examples are inclusion-maximal.
+The 420-edge example obeys the outer inequalities. Adjoining the prescribed 15 vertices and 189 edges gives examples/rooted-609.json, which satisfies every one of the 4,851 original pair bounds. Both examples are inclusion-maximal. For the 420-edge example, every solution on the same outer labels must delete at least 38 existing edges and add at least 122. The four missing incidences at any untouched vertex determine its options for the two new neighbors. There are 168 possible completed neighborhoods. Two untouched vertices must agree on their edge and exact common-neighbor count. Two independent maximum-clique enumerations find that at most eight of the 84 vertices can retain all their old neighbors. Each deleted edge touches only two vertices.
 
 ## Further results
 

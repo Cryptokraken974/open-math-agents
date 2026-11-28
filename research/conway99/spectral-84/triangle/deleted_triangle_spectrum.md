@@ -31,3 +31,21 @@ For a != b, the vector u_a−u_b has W-eigenvalue −12, since its coordinate su
 Adjoin three mutually adjacent vertices, one joined to each fiber. The old-old common-neighbor counts gain R, so W=2J−R exactly restores the required equations. A new and an old vertex in its fiber have one common neighbor there. A new vertex and an old vertex of another fiber have one common neighbor in its fiber and a second from the triangle; with a high vertex there are precisely two in the new vertex's fiber. Two new vertices have exactly the third in common. All degrees equal fourteen. This reconstructs the Conway graph.
 
 The argument is mathematical and does not assert that p is realized. It does not use a classification of graphs with smallest eigenvalue −2.
+
+## A weaker sufficient test using two eigenvalue bounds and short cycles
+
+A complete target characteristic polynomial is unnecessary. Equivalently, find a simple graph on 96 vertices with 654 edges satisfying both of these tests.
+
+* Apart from a single eigenvalue, all adjacency eigenvalues lie in the closed interval [-4,3].
+* With C3 and C4 the numbers of unoriented simple triangles and four-cycles (including those with chords), 2 C4 + 3 C3 = 4362.
+
+Indeed the characteristic polynomial above passes both. Its triangle count is 212 and its four-cycle count is 1863. For any graph with this order and edge count set W, R, b_i as above. Using tr B³=6C3 and tr B⁴=2 sum d_i²−1308+8C4 gives the exact identity
+
+    4(2 C4 + 3 C3 − 4362)
+       = sum_(i,j) R_ij(R_ij−1) + sum_i b_i(b_i−1).
+
+Thus 4362 is a universal lower bound, and equality forces both b and R to be binary. As previously, R has 36 diagonal ones, and the sum of all its entries is 432. The eigenvalue interval makes W have at most one positive eigenvalue. Its diagonal 2 on high vertices shows it has precisely one. The interlacing and Schur-complement arguments above force R to be supported on lows, positive semidefinite, and a direct sum of all-ones blocks.
+
+These blocks have sizes summing to 36 and squared sizes summing to 432, so there must be at least three. But [B,R]=2[B,J] gives precisely two neighbors in each block for every high vertex, hence there are 120 edges from the high set into each block. Low vertices have total degree 13, so a block has at least ten vertices. There are at most three blocks. This forces the three sizes to be equal to twelve. As above, every low vertex has three low neighbors, and for each pair of blocks the cross-degrees are constant.
+
+Finally let D be the 3 by 3 low-quotient matrix: D_ab is the number of neighbors in fiber b of any vertex in fiber a. It is a symmetric integral matrix of row sum three. On the subspace of differences between fiber indicators the high coordinates of B times a difference vanish, since every high vertex sees two in each fiber. Thus D represents B on that subspace, where W=−12I yields D²+D=0. It follows that J_3−D is an integral orthogonal projection: it vanishes on constants, and on their orthogonal complement has eigenvalues zero or one. An integral symmetric projection must be diagonal (each diagonal entry is its row's sum of squared entries and is either 0 or 1). A diagonal matrix that annihilates constants is zero. Therefore D=J_3. All mixed equations hold and the triangle reconstruction above applies.
