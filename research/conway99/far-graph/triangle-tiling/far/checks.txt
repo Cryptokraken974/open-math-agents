@@ -1,0 +1,7 @@
+Unseeded far-only reconstruction accepted with all pairs verified
+Global signed-pair mod-four system: variables 720 nullity 1
+Minimum saturated-overlap degree in each label column: [27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27]
+All signed columns forced up to one overall sign by complementary ranks: True
+Unseeded graph agrees edge-for-edge with the input up to the stated global interchange.
+k 22 far 180 signed rank 19 pivot domain sizes [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+All 161 remaining signed rows forced correctly. All 243 vertices reconstructed, every edge and every pair checked.

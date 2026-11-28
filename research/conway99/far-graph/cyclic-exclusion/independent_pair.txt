@@ -1,0 +1,6 @@
+checked 64
+checked 128
+checked 192
+checked 256
+checked 320
+verified 320 pair certificates; compared 3522 pairs of neighborhood choices

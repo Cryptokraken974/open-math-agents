@@ -1,0 +1,2 @@
+Directly enumerated rows: 7737519 4686984 211928
+Directly partitioned orbits: 10974 6437 381

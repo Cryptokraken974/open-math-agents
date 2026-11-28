@@ -1,0 +1,4 @@
+9-point rook graph: all 36 two-anchor completions verified
+243-point positive control: with 108 anchors, all 29403 pair counts pass; original recovered: True
+Positive residuals, ambiguous pivot entries, chosen edges, pivot combinations: (54, 0, 0, 1)
+Conway bound for m=1..99: 27 by interval width; after tightness/degree: 21 ambiguous and 203490 pivot rows at most

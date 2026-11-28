@@ -1,0 +1,17 @@
+Counter({'partial': 15, 'cap': 6, 'disconnected': 3})
+1032 1032 1032 0213 triangle 2 double 14
+1032 1032 1032 2301 triangle 0 double 12
+1032 1032 1032 2310 triangle 0 double 12
+1032 1032 2301 0123 triangle 4 double 16
+1032 1032 2301 0213 triangle 2 double 6
+1032 1032 2301 0231 triangle 1 double 9
+1032 1032 2301 0321 triangle 2 double 10
+1032 1032 2301 1230 triangle 0 double 8
+1032 1032 2301 1302 triangle 0 double 12
+1032 1032 2301 2301 triangle 0 double 12
+1032 1032 2301 2310 triangle 0 double 8
+1032 1032 2301 3210 triangle 0 double 4
+1032 2301 1032 0321 triangle 2 double 14
+1032 2301 3210 0123 triangle 4 double 12
+1032 2301 3210 1032 triangle 0 double 8
+complete one-row constraints, including disjoint options for parallel far points: 15 of 15

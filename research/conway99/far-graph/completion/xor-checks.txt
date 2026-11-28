@@ -1,0 +1,2 @@
+9-point rook graph: successful independent 3-anchor selections 78
+243-point graph: 109 independent anchors, 134 remaining vectors; all 29403 pair counts verified. Original recovered: True

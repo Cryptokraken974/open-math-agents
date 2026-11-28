@@ -1,0 +1,2 @@
+Signed columns: 20 largest number of missing propagation edges at a vertex: 8
+From the 180 far vertices the independent deterministic lift reconstructed 243 vertices; all 29403 pair counts verified.

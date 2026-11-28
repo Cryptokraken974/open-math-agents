@@ -1,0 +1,5 @@
+{'valency': 4, 'exterior_vertices': 4, 'triangles': 0, 'triangle_edges': 0, 'recovered_edges': 4, 'disjoint_nonedges_tested': 2} full input graph recovered exactly and all pairs pass
+{'valency': 22, 'exterior_vertices': 220, 'triangles': 660, 'triangle_edges': 1980, 'recovered_edges': 220, 'disjoint_nonedges_tested': 17930} full input graph recovered exactly and all pairs pass
+pairwise-disjoint label edges 2562 ranks for parity, graph degree, joint 286 83 356
+disjoint triples 35560 ranks for parity, point use, joint 273 84 357
+odd point uses and zero triple checksum consistent True
