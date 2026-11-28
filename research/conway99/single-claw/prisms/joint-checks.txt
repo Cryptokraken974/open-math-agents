@@ -1,0 +1,13 @@
+positions 3 colors id projected multisets 0 signed searches 0 all UNSAT, nodes 0
+positions 3 colors 3 projected multisets 4086 signed searches 126 all UNSAT, nodes 2914209
+positions 33 colors id projected multisets 3741 signed searches 110 all UNSAT, nodes 2859782
+positions 33 colors 3 projected multisets 69018 signed searches 2149 all UNSAT, nodes 17485096
+positions 5 colors id projected multisets 1212 signed searches 67 all UNSAT, nodes 2392161
+positions 6 colors id projected multisets 79 signed searches 17 all UNSAT, nodes 733649
+positions 4 colors id projected multisets 2317 signed searches 132 all UNSAT, nodes 5842535
+positions 222 colors id projected multisets 72283 signed searches 615 all UNSAT, nodes 5841409
+positions 2 colors id projected multisets 14679 signed searches 134 all UNSAT, nodes 3825729
+positions 22 colors id projected multisets 669879 signed searches 14933 all UNSAT, nodes 107781606
+positions 2 colors 2 projected multisets 190227 signed searches 4162 all UNSAT, nodes 72726408
+positions 22 colors 2 projected multisets 105271 signed searches 6856 all UNSAT, nodes 65604690
+positions 222 colors 2 projected multisets 1250311 signed searches 26889 all UNSAT, nodes 233189236

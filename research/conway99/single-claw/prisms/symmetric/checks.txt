@@ -1,0 +1,17 @@
+27 admissible multiplicity profiles in three orbits of sizes 6, 15 and 6.
+
+0 options [513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513, 513]
+
+0 Counter() []
+
+1 options [105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105, 105]
+
+domain sizes 105 105 105 105 105 105 105 105 105 105 105 105 105 105 105 105 105 105
+UNSAT nodes 246888
+
+2 options [68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68, 68]
+
+domain sizes 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68 68
+UNSAT nodes 284384
+
+Positive control: all inter-coordinate counts passed; distinct row agreement histogram: {0: 474, 1: 1008, 2: 252, 3: 36}

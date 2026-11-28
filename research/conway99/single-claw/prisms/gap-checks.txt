@@ -1,0 +1,21 @@
+case 1 finished search, current threshold 36, nodes 56030
+case 2 finished search, current threshold 36, nodes 13717
+case 3 finished search, current threshold 36, nodes 3273184
+case 4 finished search, current threshold 36, nodes 3
+case 5 finished search, current threshold 36, nodes 19
+case 6 finished search, current threshold 36, nodes 19
+case 7 finished search, current threshold 36, nodes 3
+case 8 finished search, current threshold 36, nodes 28329
+case 9 finished search, current threshold 36, nodes 1062
+case 10 finished search, current threshold 36, nodes 8169
+case 11 finished search, current threshold 36, nodes 1332898
+case 12 finished search, current threshold 36, nodes 929
+case 13 finished search, current threshold 36, nodes 1780
+case 14 finished search, current threshold 36, nodes 14950
+case 15 finished search, current threshold 36, nodes 2510
+case 16 finished search, current threshold 36, nodes 6264
+case 17 finished search, current threshold 36, nodes 1378226
+case 18 finished search, current threshold 36, nodes 382716
+case 19 finished search, current threshold 36, nodes 839145
+case 20 finished search, current threshold 36, nodes 1436383
+All 20 cyclic cases require at least 36 triple agreements. Witness balanced-control.json attains 36.

@@ -1,0 +1,23 @@
+100 of 2269 profiles excluded.
+200 of 2269 profiles excluded.
+300 of 2269 profiles excluded.
+400 of 2269 profiles excluded.
+500 of 2269 profiles excluded.
+600 of 2269 profiles excluded.
+700 of 2269 profiles excluded.
+800 of 2269 profiles excluded.
+900 of 2269 profiles excluded.
+1000 of 2269 profiles excluded.
+1100 of 2269 profiles excluded.
+1200 of 2269 profiles excluded.
+1300 of 2269 profiles excluded.
+1400 of 2269 profiles excluded.
+1500 of 2269 profiles excluded.
+1600 of 2269 profiles excluded.
+1700 of 2269 profiles excluded.
+1800 of 2269 profiles excluded.
+1900 of 2269 profiles excluded.
+2000 of 2269 profiles excluded.
+2100 of 2269 profiles excluded.
+2200 of 2269 profiles excluded.
+1520475 projections, 2269 orbit representatives, 29576368 nodes. All ruled out.

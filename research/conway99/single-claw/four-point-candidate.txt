@@ -1,0 +1,14 @@
+Tested 7718004 quadruples with specified center. Violations 274617. Maximum 6. Witness (leaves then center): 10 29 82 0
+-6 462
+-5 5691
+-4 45444
+-3 236943
+-2 801549
+-1 1679769
+0 2154432
+1 1708455
+2 810642
+3 227556
+4 41244
+5 5586
+6 231
