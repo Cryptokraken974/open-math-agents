@@ -14,7 +14,7 @@ Check an 84-vertex candidate with python3 spectral_reconstruction.py candidate.j
 | Target | Verified example | Limitation of this example |
 | --- | ---: | --- |
 | 99-vertex packing, target 690 edges | 615 edges | All 4,236 missing edges are individually forbidden. Admitting even one new edge costs at least three deletions. |
-| Labeled 84-vertex packing, target 504 edges | 420 edges | This example is 10-regular and inclusion-maximal. Every vertex has a unique maximum neighborhood if the other 83 vertices are fixed. |
+| Labeled 84-vertex packing, target 504 edges | 420 edges | This example is 10-regular and inclusion-maximal. Its edges cannot be improved by changing all edges incident to any chosen one or two exterior vertices (exact finite checks). |
 | 99 vertices induced from a strongly regular (243,22,1,2) graph | 558 edges | A spectral integer inequality proves this is the maximum over all subsets of all such hosts. The ternary host attains it. |
 
 Reproduce the finite checks:
@@ -24,6 +24,7 @@ Reproduce the finite checks:
     python3 examples/check_615_deletions.py examples/packing-615.json
     python3 check_packings.py 84 examples/outer-420.json
     python3 examples/check_420_stars.py examples/outer-420.json
+    python3 examples/check_420_two_stars.py examples/outer-420.json
     python3 rooted_control.py
     python3 spectral_reconstruction.py
 
@@ -33,6 +34,7 @@ The 420-edge example obeys the outer inequalities. Adjoining the prescribed 15 v
 
 - [Degree bounds](degree/degree_certificate_proof.md) give maximum degree at most 14 for packings with 687 or more edges. At and above 690 this follows from a Lean-checked inequality. The three lower edge counts use 250 exact rational infeasibility certificates.
 - [Triangle reconstruction](triangle/reconstruction.md) gives a separate 60-vertex search and describes which outer incidence data uniquely determine the 36 unknown near vertices' adjacencies. The [far-graph obstruction](triangle/far_spectrum.md) excludes all Cayley graphs on the 60 far vertices, including when that symmetry need not extend to the full graph. A further [96-vertex spectral criterion](triangle/deleted_triangle_spectrum.md) uses deletion of the triangle itself. 
+- [Translation-invariant starting graphs](cores/result.md) exclude five full undirected translation directions in any cyclic or abelian labeling, even allowing the completion to break all translation symmetry.
 - [Ternary host bound](ternary/bound.md) gives the 558-edge inequality and a sharp example.
 
 ## Formal scope
