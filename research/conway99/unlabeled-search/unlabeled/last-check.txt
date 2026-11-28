@@ -1,0 +1,2 @@
+Compatible mate-blocks 60 labels per block graph 6 nodes 106
+Number of true nearly-complete fibers by modular residual nullity {1: 60}

@@ -1,0 +1,8 @@
+Known graph 243 far set 180 visible far set 162 erased star 18
+Signed-incidence residual rank 36 of at most 36
+Max domain over all rows 90 anchor domain sizes [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 60, 60, 60, 60, 60, 60, 60, 60, 60]
+Anchored recovery agrees on every incidence; every hidden star row has one surviving option.
+Triangle control {'triangles': 300, 'shared_label_edges': 180, 'fixed_crossings': 20}
+dimensions of single-label support subspaces [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+UNSEEDED: all three incidence systems and the hidden matching recovered, up to interchanging the first two colors.
+Unseeded hidden-star completion followed by full reconstruction: all 29403 common-neighbor checks pass.

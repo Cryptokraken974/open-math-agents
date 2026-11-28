@@ -1,0 +1,6 @@
+Far rank 108 initial candidates 120 in range 120
+Correct norm 120 target 60
+Clique-search nodes 715 found 12
+Distinct support families 2 pairwise intersection sizes [0]
+Full order 243 verified pairs 29403
+Recovered original incidence support family True

@@ -1,0 +1,3 @@
+row classes 17792, selected 1715, selected labeled rows 1163415
+14-label lifts 39740, admitted directly 24147, uncovered before using square average and orientation 15593, unmatched core signatures 54
+All local completions passed pair caps. All reversed uncovered shapes have maximum combined weight strictly below two.

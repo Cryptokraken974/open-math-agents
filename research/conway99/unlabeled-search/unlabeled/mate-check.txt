@@ -1,0 +1,2 @@
+Compatible mate-blocks 60 labels per block graph 6 nodes 106
+Labelings passing direct reconstruction 6 of 6

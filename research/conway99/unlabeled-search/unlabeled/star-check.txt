@@ -1,0 +1,1 @@
+n 180 nodes 2512 bare cliques 120 support candidates 120

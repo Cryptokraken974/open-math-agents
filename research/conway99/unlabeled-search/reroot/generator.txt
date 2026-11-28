@@ -1,0 +1,6 @@
+raw row-orbit lifts 39740 projection signatures 4653
+1 chart options: 3 signatures
+2 chart options: 24 signatures
+3 chart options: 262 signatures
+4 chart options: 280 signatures
+5 chart options: 4084 signatures

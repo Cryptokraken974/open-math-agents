@@ -1,0 +1,3 @@
+rook 9 vertices; 2 edge classes of size 9 ; 2 two-slot swap components
+ternary Golay 243 vertices; 11 edge classes of size 243 ; 11 two-slot swap components
+rook automorphisms by (swap, fixed points): [((False, 0), 4), ((False, 9), 1), ((True, 3), 6)]

@@ -1,0 +1,13 @@
+systematic multisets 170544, passing min-distance and disjoint-support tests 855
+weaker relaxation has a rank-seven witness
+five-dimensional codes up to coordinate relabeling 3
+matching pairs 27336; forward 48 both 0
+matching pairs 14208; forward 0 both 0
+matching pairs 13056; forward 768 both 768
+scaffold class size 576
+scaffold class size 192
+no pair assignment; recursive calls 36
+no pair assignment; recursive calls 131
+four-dimensional code with no weight-four relation: matching pairs 924747; forward 153600 both 0
+rank-eight positive control satisfies every two-fiber pair assignment and exact near matching count
+third fiber on this rank-eight control: 984 single-column options, 198 matching-search nodes, 0 completions
