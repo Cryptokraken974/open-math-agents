@@ -1,0 +1,6 @@
+3127 transitive declarations in MatrixCount.twoColumns
+axioms [propext, Quot.sound, Classical.choice]
+Verified MatrixCount.twoColumns from its transitive closure in an empty kernel environment.
+3127 transitive declarations in MatrixCount.threeColumns
+axioms [propext, Quot.sound, Classical.choice]
+Verified MatrixCount.threeColumns from its transitive closure in an empty kernel environment.
