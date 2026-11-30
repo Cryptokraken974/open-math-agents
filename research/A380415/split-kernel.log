@@ -1,0 +1,3 @@
+5427 transitive declarations in A380415Crossing.noRoot
+axioms [propext, Quot.sound, Classical.choice]
+Verified A380415Crossing.noRoot from its transitive closure in an empty kernel environment.
