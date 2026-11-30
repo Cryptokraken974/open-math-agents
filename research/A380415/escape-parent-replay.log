@@ -1,0 +1,3 @@
+8966 transitive declarations in A380415Crossing.parent_from_dips
+axioms [Classical.choice, propext, Quot.sound]
+Verified A380415Crossing.parent_from_dips from its transitive closure in an empty kernel environment.

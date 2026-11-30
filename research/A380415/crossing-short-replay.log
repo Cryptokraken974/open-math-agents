@@ -1,0 +1,3 @@
+9037 transitive declarations in A380415Crossing.sparsity
+axioms [Classical.choice, propext, Quot.sound]
+Verified A380415Crossing.sparsity from its transitive closure in an empty kernel environment.

@@ -1,0 +1,3 @@
+9844 transitive declarations in A380415Crossing.finite_aperture
+axioms [Classical.choice, propext, Quot.sound]
+Verified A380415Crossing.finite_aperture from its transitive closure in an empty kernel environment.
