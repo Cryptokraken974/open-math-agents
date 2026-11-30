@@ -1,0 +1,3 @@
+10603 transitive declarations in A380415Image.reduce374
+axioms [Classical.choice, propext, Quot.sound]
+Verified A380415Image.reduce374 from its transitive closure in an empty kernel environment.
