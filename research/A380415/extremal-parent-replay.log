@@ -1,0 +1,3 @@
+10529 transitive declarations in Gate415.parent_iff
+axioms [Classical.choice, propext, Quot.sound]
+Verified Gate415.parent_iff from its transitive closure in an empty kernel environment.

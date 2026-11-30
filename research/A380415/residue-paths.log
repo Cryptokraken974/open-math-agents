@@ -1,0 +1,4 @@
+modulus 2 horizon 7006 cut 3 false path value 16000 prime cluster width 0 impossible odd-totient seeds 2702
+modulus 6 horizon 21012 cut 3 false path value 48120 prime cluster width 2 impossible odd-totient seeds 7364
+modulus 30 horizon 70084 cut 3 false path value 165456 prime cluster width 54 impossible odd-totient seeds 23386
+modulus 210 horizon 315217 cut 3 false path value 721596 prime cluster width 984 impossible odd-totient seeds 104156

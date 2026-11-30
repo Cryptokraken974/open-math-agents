@@ -1,0 +1,3 @@
+4996 transitive declarations in A380415Interval.impossible
+axioms [propext, Quot.sound, Classical.choice]
+Verified A380415Interval.impossible from its transitive closure in an empty kernel environment.
