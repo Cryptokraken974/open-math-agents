@@ -1,0 +1,3 @@
+4917 transitive declarations in A380415Residue.finite_path
+axioms [propext, Quot.sound, Classical.choice]
+Verified A380415Residue.finite_path from its transitive closure in an empty kernel environment.

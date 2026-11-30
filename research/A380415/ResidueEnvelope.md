@@ -31,3 +31,16 @@ The synthetic input p_k−(2k+1) is even and is congruent to p_(k+1)−1 mod q. 
 **Verification scope.** ResidueBarrier.lean formalizes the finite prime-path implication. The preceding passage from the published analytic estimate to arbitrarily large prime paths is a written proof. It has not been formalized in Lean. The finite witness generator checks every input, primality, nonnegativity, comparison and residue for moduli 2, 6, 30 and 210. For M=210, N=315217 and b=3 it reaches 721596. The actual state is 32. Run python3 residue_paths.py to regenerate the four controls.
 
 A further control tests a necessary property lost by the residue envelope. At a nonempty positive cut the genuine state must itself be the totient of an odd input. For t=2 mod 4, two distinct odd prime factors in that input would give 4|t. Thus t must be p^(e−1)(p−1) for some prime p=3 mod 4. The verifier enumerates all such values up to the largest seed. For the modulus-210 path, 104156 interpolated seeds fail even this one necessary predicate. Keeping this predicate eliminates the displayed false trajectory. Whether it rules out all false trajectories or proves the desired upper bound is open.
+
+## Stronger finite check with prime-image seeds
+
+To test whether the odd-totient condition repairs the one-step bound, we rebuilt the paths with a stronger rule. At every interpolated step the seed s must satisfy that s+1 is prime, certifying s=φ(s+1). The translated input 2k+1+s must likewise be prime. The initial seed is the actual empty seed zero. False paths still exist for each tested modulus; the table gives the final state at cut 3.
+
+| Modulus | Horizon | Interpolated | Actual |
+|---:|---:|---:|---:|
+| 2 | 7006 | 20878 | 32 |
+| 6 | 21012 | 61656 | 32 |
+| 30 | 70084 | 203226 | 32 |
+| 210 | 315217 | 500886 | 32 |
+
+prime_image_path.py emits a SHA-256 digest of each full chosen prime sequence. verify_prime_image.py searches in seed coordinates, checks the digest using an independent linear sieve, and reevaluates the true nest by factorization. These finite counterexamples exclude the method for these moduli even when every interpolated seed must be a prime's totient. The all-moduli written theorem above concerns the unfiltered downward closure.
