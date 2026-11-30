@@ -9,3 +9,5 @@ For odd x one has x≤phi(x)². Each odd prime power p^e contributes phi(p^e)²�
 The Lean certificate proves completeness of a third enumeration without relying on Python. If n=p*m is odd with p its least prime, then phi(n)=d*phi(m), where d=p if p divides m, and d=p−1 otherwise. Both possibilities divide the target, both are at least two, and p≤phi(n)+1. Recursion on the smaller target therefore covers every preimage. Filtering candidates by their actual totient cannot discard a genuine preimage. Low53.lean checks the 17 finite set inclusions and applies them to the actual OEIS definition. For n<17 it reuses the existing finite theorem.
 
 Compile OddBound, LowCore, InverseList, InverseStep and Low53 in dependency order, with the H1, Block, Global and Horizon prerequisites. To independently replay: lean --run ClosureChecker.lean Low53 A380415Low.classification.
+
+LowExact.lean certifies the converse as well. Witness horizons for the values in the displayed order are 1,2,3,4,5,10,6,20,7,11. The exact set of realized outputs below 54 is therefore known.
