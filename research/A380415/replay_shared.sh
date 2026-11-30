@@ -14,3 +14,7 @@ compile SharedResult
 lean -j 1 --run ClosureChecker.lean SharedResult A380415Shared.finite_stable
 lean -j 1 --run ClosureChecker.lean SharedResult A380415Shared.cut32_values
 lean -j 1 --run ClosureChecker.lean SharedCut A380415Shared.dyadic
+compile MergerDelay
+compile MergerBudget
+lean -j 1 --run ClosureChecker.lean MergerDelay A380415Shared.prime_run_separates
+lean -j 1 --run ClosureChecker.lean MergerBudget A380415Shared.loss_iff

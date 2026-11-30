@@ -1,0 +1,3 @@
+4966 transitive declarations in A380415Shared.prime_run_separates
+axioms [propext, Quot.sound, Classical.choice]
+Verified A380415Shared.prime_run_separates from its transitive closure in an empty kernel environment.
