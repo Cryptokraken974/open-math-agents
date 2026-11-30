@@ -1,0 +1,3 @@
+8741 transitive declarations in HorizonCollision.reduction
+axioms [Classical.choice, propext, Quot.sound]
+Verified HorizonCollision.reduction from its transitive closure in an empty kernel environment.
