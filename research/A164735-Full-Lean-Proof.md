@@ -1,0 +1,5 @@
+The attached source archive proves Chai Wah Wu’s recurrence and generating function for OEIS A164735 in Lean 4.33.1. The counted objects are exact three-cycles of the ordinary unpadded decimal Kaprekar map. Each cycle is counted once by its least member.
+
+[Download the source archive](A164735-Full-Lean-Proof.tar.xz). Extract it and follow A164735/README.md to rebuild. Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474. Archive SHA-256 `671a663d441411becbf18faa73e86b03ba50207c7d7453308d43553e82b247dd`.
+
+An independent verifier replayed all 73,256 transitive declarations of the final theorem in an empty kernel environment. The only axioms are propext, Classical.choice and Quot.sound. The archive includes both hypothesis proofs, the exact parent statement, a source-hash manifest and the verification logs. The argument combines Mapika’s parent reduction and contributions by billylubanski with all-width histogram proofs and Lean arithmetic and Boolean certificates. The statement was formalized by prathameshnium. This is an independent proof. A separate parent submission was already open in lefttosolve2/open-math-agents#142667.
