@@ -1,0 +1,3 @@
+2268 transitive declarations in TotientBlocks.no_filter
+axioms [propext, Quot.sound, Classical.choice]
+Verified TotientBlocks.no_filter from its transitive closure in an empty kernel environment.

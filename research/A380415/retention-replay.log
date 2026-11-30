@@ -1,0 +1,3 @@
+4814 transitive declarations in TotientBlocks.productImpliesH3
+axioms [propext, Quot.sound, Classical.choice]
+Verified TotientBlocks.productImpliesH3 from its transitive closure in an empty kernel environment.
