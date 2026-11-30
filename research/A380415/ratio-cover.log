@@ -1,0 +1,5 @@
+all horizons 400 2500 largest necessary cofactor and horizon (3197, 1221, 3037, 4)
+first failures for each proposed cofactor bound {9: (400, (829, 973), 2), 25: (400, (829, 973), 2), 100: (400, (829, 973), 2), 1000: (403, (2597, 2735), 1)}
+no coprime multiplier 2 [450, 455]
+no nontrivial common factor 11 [403, 404, 408, 426, 449, 453, 454, 458, 459, 473]
+first horizon (973, 400, 829, 2) case 406 (125, 406, 101, 1)
