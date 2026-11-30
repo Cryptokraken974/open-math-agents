@@ -1,0 +1,3 @@
+12332 transitive declarations in CentralDyadic.classification
+axioms [propext, Classical.choice, Quot.sound]
+Verified CentralDyadic.classification from its transitive closure in an empty kernel environment.
